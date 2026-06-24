@@ -1,0 +1,16 @@
+{
+  "name": "fox-bannedwa",
+  "version": "1.0.0",
+  "description": "",
+  "main": "fox.js",
+  "scripts": {
+    "start": "node fox.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "chalk": "^5.6.2"
+  }
+}
